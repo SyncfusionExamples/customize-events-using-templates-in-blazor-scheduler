@@ -1,6 +1,6 @@
 # Customize Events Using Templates in Blazor Scheduler
 
-A quick start Blazor project that helps you learn how to change the event appearance using templates in the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler). It demonstrates how to customize scheduler appointments generically across all views, as well as how to apply different customizations for each view. This sample also showcases advanced templating techniques for creating visually rich and interactive scheduler event displays, including complex event designs.
+A quick start Blazor project that helps you learn how to change the event appearance using templates in the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler). It demonstrates how to customize scheduler appointments generically across all views, as well as how to apply different customizations for each view. This sample also showcases advanced templating techniques for creating visually rich and interactive scheduler event displays, including complex event designs.
 
 ## Features
 
@@ -12,27 +12,43 @@ A quick start Blazor project that helps you learn how to change the event appear
 
 ## Prerequisites
 
-* Visual Studio 2026 (or VS Code with C# Dev Kit)
-* .NET 10.0 SDK or later
+- Visual Studio 2026 or Visual Studio Code
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## How to run the project
 
-1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio
-3. Build the solution to restore the required NuGet packages
-4. Press `F5` to start the application
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingSchedulerEvents.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
+
+```bash
+cd customize-events-using-templates-in-blazor-scheduler
+dotnet restore
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Documentation
 
 For more information and resources, refer to the official Syncfusion documentation:
 
 * **Introduction**: https://blazor.syncfusion.com/documentation/introduction
-* **Schedule Component**: https://blazor.syncfusion.com/documentation/schedule/getting-started
-* **Event Templates**: https://blazor.syncfusion.com/documentation/scheduler/appointments/#using-template
+* **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+* **Event Templates**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/appointments#customizing-event-tooltip-using-template
 
 ## Example
 
-View a live example of event template customization: https://blazor.syncfusion.com/demos/scheduler/event-template?theme=bootstrap4
+View a live example of event template customization: https://blazor.syncfusion.com/demos/scheduler/event-template?theme=fluent2
 
 ## Support
 
