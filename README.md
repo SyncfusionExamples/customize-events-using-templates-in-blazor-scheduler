@@ -12,8 +12,8 @@ A quick start Blazor project that helps you learn how to change the event appear
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -26,13 +26,19 @@ A quick start Blazor project that helps you learn how to change the event appear
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomizingSchedulerEvents.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd customize-events-using-templates-in-blazor-scheduler
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -42,7 +48,6 @@ Open the URL displayed in the terminal after the application starts.
 
 For more information and resources, refer to the official Syncfusion documentation:
 
-* **Introduction**: https://blazor.syncfusion.com/documentation/introduction
 * **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
 * **Event Templates**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/appointments#customizing-event-tooltip-using-template
 
